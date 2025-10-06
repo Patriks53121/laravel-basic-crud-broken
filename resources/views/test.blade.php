@@ -1,3 +1,7 @@
-<?php echo $variable; ?>
+<?php 
+
+echo $variable; 
+
+?>
 
 {{ $variable }}
