@@ -10,12 +10,14 @@
     @foreach($comments as $comment)
         <li>Id: {{$comment->id}}</li>
         <li>Comment: {{$comment->content}}</li>
-        <form action="/comments/delete/{{$comment->id}}">
+        <form action="/comments/delete/{{$comment->id}} " method="POST">
+            @csrf
+            @method('Delete')
             <button type="submit">Delete</button>
         </form>
         <br />
     @endforeach
     </ul>
-    
+
 </body>
 </html>
